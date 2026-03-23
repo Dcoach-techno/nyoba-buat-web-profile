@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <button id="btn-mode" class="float-button">mode gelap</button>
+    <img src="profile.jpg" alt="foto profile" class="foto-profile">
+ <h1>Hai para calon web developer!</h1>  
+ <p>ini adalah website yang dibuat di VS Code</p>
+ <h3>Daftar Minat Belajar:</h3>
+<div class="container-list">
+ <ul>
+    <li>HTML (sedang dipelajari)</li>
+    <li>CSS (Minggu Depan)</li>
+    <li>Javascript (Bulan depat)</li>
+</ul>
+</div>
+<button onclick="TanyaNama()">Klik Saya!</button>
+ <div class="social-icons">
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-github"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+</div>
+<script> 
+    function TanyaNama() {
+        let Nama = prompt("Siapa Namamu?");
+        alert("Smangat Belajarnya, " + Nama + "!");
+    }
+</script>
+<script>
+    // 1. Ambil elemen tombol dan body
+    const btn = document.getElementById('btn-mode');
+    const body = document.body;
+    // 2. Buat fungsi untuk ganti mode saat diklik
+    btn.addEventListener('click', function() {
+        // "Toggle" artinya: kalau belum ada class .dark-mode, tambahkan. Kalau sudah ada, hapus.
+        body.classList.toggle('dark-mode');
+        // Ganti teks & ikon tombolnya
+        if (body.classList.toggle(dark-mode)) {
+            btn.innerHTML = "mode terang";
+            }
+            else{
+                btn.innerHTML= "mode gelap";
+            }
+    })
+</script>
+</body>
+</html>

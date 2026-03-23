@@ -1,0 +1,133 @@
+/*hias body halaman biar cakep*/
+body {
+    background-color:#f0f2f5; /*warna abu muda*/
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+/*hias judul (h1)*/
+h1 {
+    color: #2c3e50;
+    font-size: 3rem;
+    border-bottom: 3px solid #3498db; /*garis bawah biru*/
+    display: inline-block;
+    padding-bottom: 10px;
+}
+h3 {
+    color: #970303;
+    font-size: 1rem;
+    border-bottom: 3px solid #171717; /*garis bawah biru*/
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 20px;         
+    margin-bottom: 5px; 
+}
+.container-list {
+text-align: center;
+margin-top: 5px;
+}
+ul {
+    color: #267826;
+    display: inline-block;    
+    text-align: left;         
+    margin-top: 5px;              
+    padding-left: 20px;
+}
+/*hias tombol biar lebih keren*/
+button {
+    display: block;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px; /*sudut tumpul*/
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s; /*efek halus saat disentuh*/
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/*efek tombol saat diarahkan kursor (hover)*/
+button:hover {
+    background-color: #2980b9;
+    transform: scale(1.1); /*tombol sedikit membesar*/
+    
+}
+.foto-profile {
+    width: 150px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+@media screen and (max-width: 600px) {
+ body {
+    padding: 20px;
+ }   
+ h1 {
+    font-size: 2rem;
+ }
+ .foto-profile{
+    width: 120px;
+    height: 120px;
+ }
+ button {
+    width: 100%;
+    padding: 20px;
+ }
+}
+/* Gaya untuk tombol mengapung di pojok */
+.float-button {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 100;
+
+    /* Ukuran yang lebih kecil (sekitar 60% dari sebelumnya) */
+    padding: 8px 15px;  /* Mengecilkan ruang di dalam tombol */
+    font-size: 0.8rem;  /* Mengecilkan ukuran teks/ikon */
+    border-radius: 20px; /* Membuatnya lebih lonjong/kapsul */
+    opacity: 0.9; /* Sedikit transparan */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* Bayangan lebih tipis */
+}
+.float-button:hover {
+    opacity: 1; /* Terang kembali saat disentuh mouse */
+}
+/* Aturan Tampilan Dark Mode */
+.dark-mode {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+/* Sesuaikan juga warna elemen lain saat Dark Mode aktif */
+.dark-mode h1 {
+    color: #3498db;
+    border-bottom-color: #ffffff;    
+}
+.dark-mode .container-list {
+    color: #ecf0f1;
+}
+.social-icons {
+    margin-top: 20px;
+}
+.social-icons a {
+    font-size: 2rem;
+    margin: 0 15px;
+    color: #34495e;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: #3498db;
+    transform: translateY(-5px); /* Efek melompat sedikit */
+    display: inline-block;
+}
+/* Pastikan ikon berubah warna saat Dark Mode */
+.dark-mode .social-icons a {
+    color: #ecf0f1;
+}
